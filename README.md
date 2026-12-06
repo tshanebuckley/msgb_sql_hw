@@ -8,7 +8,7 @@ The following assingnment is to assess proficiency with SQL by:
 
 ## Requirements
 
-Install pixi, a package manager and virtual envrionment tool. It is backed by conda and includes the requirements for working on this project. The easiest option is to load it with:
+Install pixi, a package manager and virtual envrionment tool. It is backed by conda and includes the requirements for working on this project. The easiest option is to load it on the CRC:
 ```
 # load pixi
 module load pixi
@@ -29,6 +29,6 @@ You can also edit and udpate your queries in the editor with CTRL+o to open the 
 
 ## Scripts, Data, and Folders
 
-Scripts beginning with a number ("00", "01", etc) and ending in ".sql" are the files that require you to write your sql commands. NOTE: script 02 does is an exception and does not require editing. The project data lives in the `./data` directory and your results live in `./results`.
+Scripts beginning with a number ("00", "01", etc) and ending in ".sql" are the files that require you to write your sql commands. NOTE: script 02 is an exception and does not require editing. The project data lives in the `./data` directory and your results live in `./results`.
 
 The `run.sh` script runs all of your sql scripts while `submission.sh` concatenates your sql scripts into one file to submit. The submission file is named `submission.txt` and it created in the root of this repository.
