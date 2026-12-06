@@ -25,6 +25,11 @@ You can start the harlequin sql browser using the following command from the roo
 harlequin data.db
 ```
 
+You will need to manually run script 00 first to initialize an empty SQLite database:
+```
+bash 00_create_db.sh
+```
+
 You can also edit and udpate your queries in the editor with CTRL+o to open the script files and run then directly within the tool. This tool is a TUI (terminal user interface), so you can use this directly on the CRC. You may even save your sql files from within harlequin with CTRL+s. Keep an eye on the hotkey list at the bottom of the TUI for guidance.
 
 ## Scripts, Data, and Folders
