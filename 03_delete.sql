@@ -1,0 +1,1 @@
+-- Delete record: 1003 1003 rs9 from lgen

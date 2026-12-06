@@ -1,0 +1,1 @@
+-- List all individuals who are missing all SNPs on chr1.

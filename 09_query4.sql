@@ -1,0 +1,1 @@
+-- Extract the IDs of all individuals who are female.
