@@ -36,4 +36,4 @@ You can also edit and udpate your queries in the editor with CTRL+o to open the 
 
 Scripts beginning with a number ("00", "01", etc) and ending in ".sql" are the files that require you to write your sql commands. NOTE: script 02 is an exception and does not require editing. The project data lives in the `./data` directory and your results live in `./results`.
 
-The `run.sh` script runs all of your sql scripts while `submission.sh` concatenates your sql scripts into one file to submit. The submission file is named `submission.txt` and it created in the root of this repository.
+The `run.sh` script runs all of your sql scripts while `submission.sh` concatenates your sql scripts into one file to submit. The submission file is named `submission.txt` and is created in the root of this repository.
