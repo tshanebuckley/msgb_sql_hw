@@ -29,10 +29,17 @@ You will need to manually run script 00 first to initialize an empty SQLite data
 ```bash
 bash 00_create_db.sh
 ```
-> [!NOTE]
-> It is easiest to at least finish script 01 before opening with harlequin.
+> [!WARNING]
+> It is easiest to at least finish and run script 01 before opening with harlequin. Without this, the `Data Catalog`, your schema/tables, will be incorrect.
 
-You can also edit and update your queries in the editor with CTRL+o to open the script files and run then directly within the tool. This tool is a TUI (terminal user interface), so you can use this directly on the CRC. You may even save your SQL files from within harlequin with CTRL+s. Keep an eye on the hotkey list at the bottom of the TUI for guidance.
+You can also edit and update your queries in the editor with CTRL+o to open the script files and run then directly within the tool. This tool is a TUI (terminal user interface), so you can use this directly on the CRC. You may even save your SQL files from within harlequin with CTRL+s. Keep an eye on the hotkey list at the bottom of the TUI for guidance. This tool also supports mouse inputs so you can use it like a normal application (you can click through the tabs and click the windows to select them).
+
+> [!NOTE]
+> The following SQL query should be helpful to execute as you test 03, 04, and 05:
+> ```sql
+> SELECT * FROM lgen
+>    WHERE fid=1003 AND iid=1003 AND var='rs9'
+>```
 
 ## Scripts, Data, and Folders
 
