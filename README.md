@@ -9,7 +9,7 @@ The following assignment is to assess proficiency with SQL by:
 ## Requirements
 
 Install pixi, a package manager and virtual environment tool. It is backed by conda and includes the requirements for working on this project. The easiest option is to load it on the CRC:
-```
+```bash
 # load pixi
 module load pixi
 # while in top folder of this repository
@@ -21,12 +21,12 @@ This puts you in a virtual environment with SQLite and harlequin installed.
 ## Viewing your Tables
 
 You can start the harlequin SQL browser using the following command from the root of this project:
-```
+```bash
 harlequin data.db
 ```
 
 You will need to manually run script 00 first to initialize an empty SQLite database:
-```
+```bash
 bash 00_create_db.sh
 ```
 
@@ -37,3 +37,8 @@ You can also edit and update your queries in the editor with CTRL+o to open the 
 Scripts beginning with a number ("00", "01", etc) and ending in ".sql" are the files that require you to write your SQL commands. NOTE: script 02 is an exception and does not require editing. The project data lives in the `./data` directory and your results live in `./results`.
 
 The `run.sh` script runs all of your SQL scripts while `submission.sh` concatenates your SQL scripts into one file to submit. The submission file is named `submission.txt` and is created in the root of this repository.
+
+Scripts can also be be run individually using the SQLite cli, for example:
+```bash
+sqlite3 data.db < 01_create_db.sql
+```
